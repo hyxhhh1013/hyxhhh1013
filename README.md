@@ -7,7 +7,7 @@
 
 **AI Agent Systems · Forward-Deployed Engineering (FDE) · Full-Stack Web**
 
-专注把概率性的大模型能力，通过清晰的上下文边界、自描述工具契约、HITL 写库硬闸与克制的交互细节，落成**确定性、可观测、可信赖的生产级软件**。
+我坚信在不久的将来，最好的编程语言一定是自然语言——而扎实的工程化能力让它真正落地。
 
 - 🌐 个人门户：[https://hyxhhh.site](https://hyxhhh.site)
 - ✍️ 工程笔记：[https://hyxhhh.site/writing](https://hyxhhh.site/writing)（支持 [RSS 订阅](https://hyxhhh.site/rss.xml)）
