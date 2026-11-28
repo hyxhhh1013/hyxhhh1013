@@ -10,8 +10,7 @@
 
 专注把概率性的大模型能力，通过清晰的上下文边界、自描述工具契约、HITL 写库硬闸与克制的交互细节，落成**确定性、可观测、可信赖的生产级软件**。
 
-- 📌 置顶自述：[我是黄奕轩：这大半年的工程实录与 5 个上线产品](https://hyxhhh.site/writing/who-is-huang-yixuan-ai-agent-fde-builder)
-- 🌐 个人门户：[https://hyxhhh.site](https://hyxhhh.site)（内置 12 工具 AI 副驾驶「小轩」与 3D 数字花园）
+- 🌐 个人门户：[https://hyxhhh.site](https://hyxhhh.site)
 - ✍️ 工程笔记：[https://hyxhhh.site/writing](https://hyxhhh.site/writing)（支持 [RSS 订阅](https://hyxhhh.site/rss.xml)）
 - 📄 在线简历：[https://hyxhhh.site/resume](https://hyxhhh.site/resume) · 📫 `hyxhhh1013@gmail.com`
 
