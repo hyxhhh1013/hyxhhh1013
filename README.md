@@ -25,7 +25,7 @@
 | **奕轩.Dev 个人门户** | 12 工具 Page-Aware AI 副驾驶「小轩」、11 模块 CMS、HttpOnly Cookie 鉴权、HTTP/2 + Brotli、首屏 JS 降 60%、WebGL 3D 数字花园 | [hyxhhh.site](https://hyxhhh.site) · [源码](https://github.com/hyxhhh1013/Myproject) |
 | **梦境拓扑 (DreamTop)** | GLM-4 结构化意象抽取 + 60 FPS 力导向图谱（字节 Trae on Campus 三等奖） | [在线体验](https://dream.hyxhhh.site/) · [源码](https://github.com/hyxhhh1013/dream-topology) |
 | **界外 (Outbounds)** | Next.js 16 三宇宙主题社区与跨宇宙 AI 伴侣（字节 Trae 中南大学二等奖） | [在线体验](https://hyxhhh.site/outbounds) · [源码](https://github.com/hyxhhh1013/Outbounds) |
-| **饭定了 (FanDingLe)** | 负向忌口硬过滤 + 多维口味加权 30 秒聚餐决策（LEV0 黑客松最佳创意奖） | [在线体验](https://eat.hyxhhh.site/) |
+| **饭定了 (FanDingLe)** | 负向忌口硬过滤 + 多维口味加权 30 秒聚餐决策（LEV0 黑客松最佳创意奖） | [在线体验](https://eat.hyxhhh.site/) · [源码](https://github.com/hyxhhh1013/fanding) |
 
 ---
 
