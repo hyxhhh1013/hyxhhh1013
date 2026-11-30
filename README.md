@@ -6,7 +6,7 @@
 [![Resume](https://img.shields.io/badge/Resume-在线简历-141413?style=flat-square)](https://hyxhhh.site/resume)
 [![RSS](https://img.shields.io/badge/RSS-Feed-141413?style=flat-square)](https://hyxhhh.site/rss.xml)
 
-**湖南农业大学 CS 24 级本科生 · AI Agent Systems · Forward-Deployed Engineering (FDE) · Full-Stack Builder**
+** CS 24 级本科生 · AI Agent Systems · Forward-Deployed Engineering (FDE) · Full-Stack Builder**
 
 专注把概率性的大模型能力，通过清晰的上下文边界、自描述工具契约、HITL 写库硬闸与克制的交互细节，落成**确定性、可观测、可信赖的生产级软件**。
 
