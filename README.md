@@ -17,33 +17,11 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.png" />
-    <img alt="01 // 代表工程与驻场交付" src="./assets/section-projects-light.png" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hyxhhh1013/AI-assisted-writing-system-for-agricultural-research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-heshu-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-heshu-light.png" /><img alt="禾书耕文 · 科研论文写作系统" src="./assets/card-heshu-light.png" width="49.8%" /></picture></a><a href="https://hyxhhh.site/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-maiya-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-maiya-light.png" /><img alt="麦芽 GEO · 跨平台桌面采集端" src="./assets/card-maiya-light.png" width="49.8%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://hyxhhh.site/writing/fde-35-readonly-tools-hitl-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-onion-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-onion-light.png" /><img alt="洋葱教育 · AI 经营 Agent 与中台" src="./assets/card-onion-light.png" width="49.8%" /></picture></a><a href="https://github.com/hyxhhh1013/Myproject"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portal-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-portal-light.png" /><img alt="奕轩.Dev · 全栈个人门户" src="./assets/card-portal-light.png" width="49.8%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hyxhhh1013/dream-topology"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dreamtop-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dreamtop-light.png" /><img alt="梦境拓扑 · DreamTop" src="./assets/card-dreamtop-light.png" width="49.8%" /></picture></a><a href="https://github.com/hyxhhh1013/Outbounds"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-outbounds-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-outbounds-light.png" /><img alt="界外 Outbounds & 饭定了" src="./assets/card-outbounds-light.png" width="49.8%" /></picture></a>
-</p>
-
-<br />
-
-<p align="center">
   <a href="https://hyxhhh.site/writing">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/section-writing-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/section-writing-light.png" />
-      <img alt="02 // 最新工程笔记" src="./assets/section-writing-light.png" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/section-writing-v2-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/section-writing-v2-light.png" />
+      <img alt="01 // 最新工程笔记" src="./assets/section-writing-v2-light.png" width="100%" />
     </picture>
   </a>
 </p>
@@ -61,9 +39,9 @@
 <p align="center">
   <a href="https://hyxhhh.site">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.png" />
-      <img alt="03 // Core Stack & Colophon" src="./assets/footer-light.png" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v2-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-v2-light.png" />
+      <img alt="02 // Core Stack & Colophon" src="./assets/footer-v2-light.png" width="100%" />
     </picture>
   </a>
 </p>
