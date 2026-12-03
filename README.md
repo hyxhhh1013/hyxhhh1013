@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://hyxhhh.site">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-      <img alt="黄奕轩 (Huang Yixuan) · 奕轩.Dev — AI Agent & Forward-Deployed Engineer" src="./assets/hero-light.png" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.png" />
+      <img alt="黄奕轩 (Huang Yixuan) · 奕轩.Dev — AI Agent & Forward-Deployed Engineer" src="./assets/hero-v2-light.png" width="100%" />
     </picture>
   </a>
 </p>
