@@ -894,17 +894,23 @@ def rebuild_all() -> None:
         render_pulse_svg(studio, "dark"),
     )
 
-    # Quick move buttons
-    reset_url = issue_url("gomoku: reset", "点击下方提交按钮即可重置 9×9 棋盘并开启新一局。")
+    # Quick move buttons (pure HTML so GitHub renders cleanly inside <p align="center">)
+    reset_url = html.escape(
+        issue_url("gomoku: reset", "点击下方提交按钮即可重置 9×9 棋盘并开启新一局。"),
+        quote=True,
+    )
     if gomoku.get("status") == "playing":
         rec_coords = get_recommended_moves(gomoku["board"], limit=8)
         quick_links = " &nbsp; ".join(
-            f"[`{coord}`]({issue_url(f'gomoku: {coord}', f'点击下方提交按钮即可在 **{coord}** 落黑子，小轩 AI 将自动迎战！')})"
+            f'<a href="{html.escape(issue_url(f"gomoku: {coord}", f"点击下方提交按钮即可在 **{coord}** 落黑子，小轩 AI 将自动迎战！"), quote=True)}"><code>{coord}</code></a>'
             for coord in rec_coords
         )
-        gomoku_controls = f"**推荐落子点（点击即落子）**：{quick_links} &nbsp; · &nbsp; [开启新一局 `↺`]({reset_url})"
+        gomoku_controls = (
+            f'<strong>推荐落子点（点击即落子）</strong>：{quick_links} &nbsp;·&nbsp; '
+            f'<a href="{reset_url}"><code>开启新一局 ↺</code></a>'
+        )
     else:
-        gomoku_controls = f"**本局已结束**：[点击开启新一局 `↺`]({reset_url})"
+        gomoku_controls = f'<strong>本局已结束</strong>：<a href="{reset_url}"><code>点击开启新一局 ↺</code></a>'
 
     # Ask XiaoXuan Q&A entries
     qa_blocks = []
