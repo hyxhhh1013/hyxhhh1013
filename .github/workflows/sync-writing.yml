@@ -1,0 +1,74 @@
+name: Sync Latest Field Notes from hyxhhh.site
+
+on:
+  schedule:
+    # Run daily at 01:00 UTC (09:00 UTC+8)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update WRITING block from RSS
+        run: |
+          python3 - <<'PY'
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          rss_url = "https://hyxhhh.site/rss.xml"
+          req = urllib.request.Request(rss_url, headers={"User-Agent": "hyxhhh1013-profile-sync/1.0"})
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              xml_data = resp.read()
+
+          root = ET.fromstring(xml_data)
+          items = root.findall(".//item")[:5]
+          if not items:
+              raise SystemExit("No RSS items found; skipping update.")
+
+          lines = []
+          for idx, item in enumerate(items, start=1):
+              title = (item.findtext("title") or "").strip().replace("[", "\\[").replace("]", "\\]")
+              link = (item.findtext("link") or "").strip()
+              if title and link:
+                  lines.append(f"- `{idx:02d}` &nbsp; [{title}]({link}) `↗`")
+
+          if not lines:
+              raise SystemExit("Parsed empty lines; skipping update.")
+
+          readme_path = Path("README.md")
+          content = readme_path.read_text(encoding="utf-8")
+          replacement = "<!-- WRITING:START -->\n" + "\n".join(lines) + "\n<!-- WRITING:END -->"
+          updated, count = re.subn(
+              r"<!-- WRITING:START -->.*?<!-- WRITING:END -->",
+              replacement,
+              content,
+              flags=re.S,
+          )
+          if count == 0:
+              raise SystemExit("WRITING markers not found in README.md.")
+
+          if updated != content:
+              readme_path.write_text(updated, encoding="utf-8")
+              print("Updated README.md with latest RSS posts.")
+          else:
+              print("No changes in RSS posts.")
+          PY
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore(writing): sync latest field notes from hyxhhh.site"
+            git push
+          fi
