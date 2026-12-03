@@ -16,8 +16,6 @@
   <a href="mailto:hyxhhh1013@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.png" /><img alt="Email hyxhhh1013@gmail.com" src="./assets/nav-email-light.png" height="36" /></picture></a>
 </p>
 
-<br />
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.png" />
