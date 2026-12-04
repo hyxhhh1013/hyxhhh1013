@@ -28,10 +28,10 @@
 
 <!-- WRITING:START -->
 - `01` &nbsp; [我是黄奕轩：大二到大三这大半年的工程流水账（麦芽 GEO · 驻场 FDE · 科研 Agent）](https://hyxhhh.site/writing/who-is-huang-yixuan-ai-agent-fde-builder) `↗`
-- `02` &nbsp; [Agent 评测体系怎么从零搭起来：结合科研写作与企业经营两个真实项目的复盘](https://hyxhhh.site/writing/agent-eval-system-from-scratch) `↗`
-- `03` &nbsp; [禾书耕文 RAG 踩坑记录：512 截断、40 秒超时和防乱引用](https://hyxhhh.site/writing/heshu-hybrid-rag-citation-gate) `↗`
+- `02` &nbsp; [拆 MiniMax M4：稀疏比、百万上下文与长程编码的工程账](https://hyxhhh.site/writing/minimax-m4-sparse-moe-million-context) `↗`
+- `03` &nbsp; [给个人站做了一次体检：清掉 500MB Git 历史、堵隐私洞，首屏 JS 砍掉 60%](https://hyxhhh.site/writing/portal-security-and-perf-hardening) `↗`
 - `04` &nbsp; [禾书耕文 46 个工具的 LangGraph 编排：怎么治好查重连调 20 次空转](https://hyxhhh.site/writing/langgraph-46-tools-sse-loop) `↗`
-- `05` &nbsp; [在洋葱教育驻场 15 周：35 个只读经营工具、写库硬闸和巨量 API 踩坑](https://hyxhhh.site/writing/fde-35-readonly-tools-hitl-gate) `↗`
+- `05` &nbsp; [Agent 评测体系怎么从零搭起来：结合科研写作与企业经营两个真实项目的复盘](https://hyxhhh.site/writing/agent-eval-system-from-scratch) `↗`
 <!-- WRITING:END -->
 
 <br />
