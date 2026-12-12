@@ -28,10 +28,10 @@
 
 <!-- WRITING:START -->
 - `01` &nbsp; [2026 工程年账：翻完 20 个仓库、2,307 次提交后的真实复盘](https://hyxhhh.site/writing/2026-github-year-in-review-2355-contributions) `↗`
-- `02` &nbsp; [AI 开始找加密算法的漏洞：NSA 的三道闸门，和变慢的共识时钟](https://hyxhhh.site/writing/ai-cryptanalysis-nsa-three-gates) `↗`
-- `03` &nbsp; [Dots 把记忆接进任务链路：从 OpenAI 韩国快闪店看记忆型助手的工程边界](https://hyxhhh.site/writing/dots-memory-to-action-layer) `↗`
-- `04` &nbsp; [拆 MiniMax M4：稀疏比、百万上下文与长程编码的工程账](https://hyxhhh.site/writing/minimax-m4-sparse-moe-million-context) `↗`
-- `05` &nbsp; [我是黄奕轩：大二到大三这大半年的工程流水账（麦芽 GEO · 驻场 FDE · 科研 Agent）](https://hyxhhh.site/writing/who-is-huang-yixuan-ai-agent-fde-builder) `↗`
+- `02` &nbsp; [GPT-6.3 Astra 的成本几何：单任务成本如何重算 agent 长跑](https://hyxhhh.site/writing/gpt-6-3-astra-cost-per-task) `↗`
+- `03` &nbsp; [AI 开始找加密算法的漏洞：NSA 的三道闸门，和变慢的共识时钟](https://hyxhhh.site/writing/ai-cryptanalysis-nsa-three-gates) `↗`
+- `04` &nbsp; [Dots 把记忆接进任务链路：从 OpenAI 韩国快闪店看记忆型助手的工程边界](https://hyxhhh.site/writing/dots-memory-to-action-layer) `↗`
+- `05` &nbsp; [拆 MiniMax M4：稀疏比、百万上下文与长程编码的工程账](https://hyxhhh.site/writing/minimax-m4-sparse-moe-million-context) `↗`
 <!-- WRITING:END -->
 
 <br />
